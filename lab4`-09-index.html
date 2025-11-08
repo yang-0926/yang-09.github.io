@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>秋分展销 - 在线图书商城</title>
+    <link type="text/css" rel="stylesheet" href="view.css">
+</head>
+<body>
+    <!-- 固定导航栏 -->
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">秋分展销</a>
+            <nav class="navigation">
+                <ul>
+                    <li><a href="#">首页</a></li>
+                    <li class="dropdown">
+                        <a href="#">图书分类 ▼</a>
+                        <div class="dropdown-menu">
+                            <a href="#">小说</a>
+                            <a href="#">传记</a>
+                            <a href="#">历史</a>
+                            <a href="#">哲学</a>
+                            <a href="#">经济</a>
+                        </div>
+                    </li>
+                    <li><a href="#">热门推荐</a></li>
+                    <li><a href="#">新书上市</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="main-content">
+            <!-- 左侧分类 -->
+            <aside class="sidebar">
+                <h3 class="category-title">图书分类</h3>
+                <ul class="category-list">
+                    <li><a href="#">小说</a></li>
+                    <li><a href="#">传记</a></li>
+                    <li><a href="#">历史</a></li>
+                    <li><a href="#">哲学</a></li>
+                    <li><a href="#">经济</a></li>
+                    <li><a href="#">科普</a></li>
+                    <li><a href="#">艺术</a></li>
+                </ul>
+                
+                <div class="filter-section">
+                    <div class="filter-dropdown" id="filter-dropdown">
+                        <button class="filter-btn">价格筛选 ▼</button>
+                        <div class="filter-options">
+                            <label><input type="checkbox"> 0-50元</label>
+                            <label><input type="checkbox"> 50-100元</label>
+                            <label><input type="checkbox"> 100元以上</label>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+            
+            <!-- 中间内容 -->
+            <main class="content">
+                <h2 class="section-title">热门推荐</h2>
+                <div class="book-grid">
+                    <!-- 图书卡片1 -->
+                    <div class="book-card">
+                        <div class="book-image" >
+                             <img src="橘子不是唯一的水果.jpg" alt="橘子不是唯一的水果">
+                            <div class="book-overlay">
+                               
+                                <button class="quick-view">快速查看</button>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h3>橘子不是唯一的水果</h3>
+                            <p class="price">¥59.00</p>
+                        </div>
+                    </div>
+                    
+                    <!-- 图书卡片2 -->
+                    <div class="book-card">
+                        <div class="book-image" >
+                            <img src="当光有了形状.jpg" alt="当光有了形状">
+                            <div class="book-overlay">
+                                <button class="quick-view">快速查看</button>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h3>当光有了形状</h3>
+                            <p class="price">¥45.00</p>
+                        </div>
+                    </div>
+                    
+                    <!-- 图书卡片3 -->
+                    <div class="book-card">
+                        <div class="book-image" >
+                           <img src="不晚.jpg" alt="不晚"> 
+                            <div class="book-overlay">
+                                <button class="quick-view">快速查看</button>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h3>不晚</h3>
+                            <p class="price">¥68.00</p>
+                        </div>
+                    </div>
+                    
+                    <!-- 图书卡片4 -->
+                    <div class="book-card">
+                        <div class="book-image" >
+                             <img src="百年孤独.jpg" alt="百年孤独">
+                            <div class="book-overlay">
+                                <button class="quick-view">快速查看</button>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h3>百年孤独</h3>
+                            <p class="price">¥49.00</p>
+                        </div>
+                    </div>
+                    
+                    <!-- 图书卡片5 -->
+                    <div class="book-card">
+                        <div class="book-image" >
+                            <img src="活着.jpg" alt="活着">
+                            <div class="book-overlay">
+                                <button class="quick-view">快速查看</button>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h3>活着</h3>
+                            <p class="price">¥38.00</p>
+                        </div>
+                    </div>
+                    
+                    <!-- 图书卡片6 -->
+                    <div class="book-card">
+                        <div class="book-image" >
+                            <img src="追风筝的人.jpg" alt="追风筝的人">
+                            <div class="book-overlay">
+                                <button class="quick-view">快速查看</button>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h3>追风筝的人</h3>
+                            <p class="price">¥42.00</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <h2 class="section-title">新书上市</h2>
+                <div class="new-books">
+                    <table class="book-list">
+                        <tr>
+                            <td><img src="行为心理学.jpg" alt="行为心理学"></td>
+                            <td><a href="#">行为心理学</a></td>
+                            <td class="price">¥32.00</td>
+                        </tr>
+                        <tr>
+                            <td><img src="月亮与六便士.jpg" alt="月亮与六便士"></td>
+                            <td><a href="#">月亮与六便士</a></td>
+                            <td class="price">¥48.00</td>
+                        </tr>
+                        <tr>
+                            <td><img src="自卑与超越.jpg" alt="自卑与超越"></td>
+                            <td><a href="#">自卑与超越</a></td>
+                            <td class="price">¥55.00</td>
+                        </tr>
+                        <tr>
+                            <td><img src="人类简史.jpg" alt="人类简史"></td>
+                            <td><a href="#">人类简史</a></td>
+                            <td class="price">¥68.00</td>
+                        </tr>
+                    </table>
+                </div>  
+            </main>
+            
+            <!-- 右侧促销 -->
+            <aside class="promo-sidebar">
+                <div class="promo-item">
+                    <img src="精装三册.jpg" alt="精装三册促销">
+                </div>
+                <div class="promo-item">
+                    <img src="第七天.jpg" alt="第七天促销">
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // 获取图书分类菜单
+            const bookCategory = document.querySelector('.dropdown');
+            const dropdown = bookCategory.querySelector('.dropdown-menu');
+
+            // 点击事件监听
+            bookCategory.addEventListener('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                dropdown.classList.toggle('show');
+            });
+
+            // 点击页面其他地方关闭菜单
+            document.addEventListener('click', function(event) {
+                if (!bookCategory.contains(event.target)) {
+                    dropdown.classList.remove('show');
+                }
+            });
+            
+            // 价格筛选下拉菜单
+            const filterBtn = document.querySelector('.filter-btn');
+            const filterOptions = document.querySelector('.filter-options');
+            
+            filterBtn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                filterOptions.style.display = filterOptions.style.display === 'block' ? 'none' : 'block';
+            });
+            
+            // 点击页面其他地方关闭筛选菜单
+            document.addEventListener('click', function() {
+                filterOptions.style.display = 'none';
+            });
+            
+            // 阻止筛选菜单内部点击事件冒泡
+            filterOptions.addEventListener('click', function(e) {
+                e.stopPropagation();
+            });
+        });
+    </script>
+</body>
+</html>
